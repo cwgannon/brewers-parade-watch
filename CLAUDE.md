@@ -6,13 +6,6 @@ brewers-parade-watch — a single-page "parade experience" dashboard for the Bre
 Series parade: streams, route map with a parade tracker, traffic cameras, fan chatter, beat
 reporters, weather. Built on parade day (October 30, 2026). See [`README.md`](README.md).
 
-## Communication style
-
-Write for cwg, who owns this project and does not write code for a living. Lead with
-what changed and what it now does; put the mechanism underneath. Plain English beats
-jargon, and a sentence that only parses if you already know the code is a sentence that
-failed.
-
 ## Commands
 
 From the repo root (Node 22+):
